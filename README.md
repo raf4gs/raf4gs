@@ -12,7 +12,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
 <h1 align="center">Rafael Gómez Serrano</h1>
 
 <p align="center"><b>Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)</b></p>
@@ -20,7 +19,7 @@ Here are some ideas to get you started:
 
 <p align="center">
   <a href="https://raf4gs.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-12538F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/rafael-gomez-90a2a73a0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/rafael-g%C3%B3mez-serrano-90a2a73a0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ## Sobre mí
