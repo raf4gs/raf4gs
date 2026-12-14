@@ -52,6 +52,5 @@ Busco mi primera oportunidad profesional como Administrador de Sistemas Júnior,
 |---|---|
 | Clúster de alta disponibilidad | Proyecto de fin de ciclo en grupo con Proxmox, HAProxy y Keepalived |
 | WordPress con Docker Compose | Web propia desplegada en una máquina virtual Debian |
-| Anhedonia | Web personal para volver a disfrutar de los videojuegos, con Supabase e IGDB |
 
 Puedes ver todos mis proyectos en mi [portfolio](https://raf4gs.github.io/portfolio/).
